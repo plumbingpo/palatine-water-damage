@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationpalatine.com/sitemap.xml
